@@ -1,0 +1,24 @@
+{
+  "name": "MAGHI SPARES AND BATTERIES — Billing & Inventory",
+  "short_name": "Maghi Spares",
+  "description": "Offline-first GST billing, POS, and inventory management system for Maghi Spares and Batteries.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#F5F7FA",
+  "theme_color": "#172C45",
+  "orientation": "any",
+  "icons": [
+    {
+      "src": "/icons/icon-192.svg",
+      "sizes": "192x192",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/icons/icon-512.svg",
+      "sizes": "512x512",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

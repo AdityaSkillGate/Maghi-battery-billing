@@ -1,0 +1,120 @@
+@media (max-width: 1280px) {
+  .grid-5 {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+
+  .grid-4 {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .header-search-wrap {
+    max-width: 260px;
+  }
+}
+
+@media (max-width: 1024px) {
+  .sidebar-desktop {
+    display: none;
+  }
+
+  .mobile-menu-btn {
+    display: inline-flex;
+  }
+
+  .grid-3 {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .header-date-pill {
+    display: none;
+  }
+}
+
+@media (max-width: 768px) {
+  .app-header {
+    padding: 8px 14px;
+    flex-wrap: wrap;
+  }
+
+  .header-search-wrap {
+    order: 3;
+    max-width: 100%;
+    flex-basis: 100%;
+  }
+
+  .page-container {
+    padding: 16px;
+  }
+
+  .operator-pill,
+  .header-status-label {
+    display: none;
+  }
+
+  .grid-2,
+  .grid-3,
+  .grid-4,
+  .grid-5,
+  .invoice-classic-party-grid,
+  .invoice-classic-footer-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media print {
+  @page {
+    margin: 10mm;
+  }
+
+  .no-print,
+  .app-shell,
+  .sidebar-desktop,
+  .app-header,
+  .modal-header {
+    display: none !important;
+  }
+
+  .modal-backdrop {
+    position: static;
+    inset: auto;
+    background: none;
+    padding: 0;
+    overflow: visible;
+    display: block;
+  }
+
+  .modal-panel {
+    width: 100%;
+    max-width: 100%;
+    max-height: none;
+    border: none;
+    box-shadow: none;
+    overflow: visible;
+  }
+
+  .modal-body {
+    padding: 0;
+    overflow: visible;
+  }
+
+  .invoice-a4 {
+    border: 1px solid #1e293b;
+    padding: 0;
+  }
+
+  .invoice-classic-party-grid {
+    grid-template-columns: 1.15fr 1fr !important;
+  }
+
+  .invoice-classic-footer-grid {
+    grid-template-columns: 1.2fr 0.9fr 1fr !important;
+  }
+
+  .invoice-thermal {
+    width: 80mm;
+    max-width: 80mm;
+    margin: 0;
+    border: none;
+    padding: 4mm;
+  }
+}

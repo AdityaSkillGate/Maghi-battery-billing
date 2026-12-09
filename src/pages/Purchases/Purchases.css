@@ -1,0 +1,27 @@
+.purchases-kpi-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: var(--space-3);
+}
+
+.purchases-toolbar {
+  display: grid;
+  grid-template-columns: 1fr 240px 210px;
+  gap: var(--space-3);
+  margin-bottom: var(--space-4);
+}
+
+.purchase-picker-row {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  gap: var(--space-3);
+  align-items: end;
+}
+
+@media (max-width: 900px) {
+  .purchases-kpi-grid,
+  .purchases-toolbar,
+  .purchase-picker-row {
+    grid-template-columns: 1fr;
+  }
+}
